@@ -1,0 +1,6 @@
+playwright
+pytest
+requests
+loguru
+python-dotenv
+pytest-html

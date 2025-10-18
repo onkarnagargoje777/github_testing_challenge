@@ -1,0 +1,479 @@
+2025-10-18 10:25:09.906 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 10:25:09.907 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 10:25:09.910 | INFO     | api.github_api:_request:9 - %s %s
+2025-10-18 10:25:11.658 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 10:25:11.660 | INFO     | api.github_api:_request:9 - %s %s
+2025-10-18 10:25:13.869 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 10:25:15.116 | INFO     | pages.login_page:navigate:9 - Navigate to login page
+2025-10-18 10:25:19.059 | INFO     | pages.login_page:login:13 - Filling login form for %s
+2025-10-18 10:25:19.385 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 10:25:20.053 | INFO     | pages.login_page:navigate:9 - Navigate to login page
+2025-10-18 10:25:21.098 | INFO     | pages.login_page:login:13 - Filling login form for %s
+2025-10-18 10:25:21.895 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 10:25:22.027 | INFO     | pages.login_page:navigate:9 - Navigate to login page
+2025-10-18 10:25:23.011 | INFO     | pages.login_page:login:13 - Filling login form for %s
+2025-10-18 10:25:23.522 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 10:29:16.251 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 10:29:16.252 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 10:29:16.253 | INFO     | api.github_api:_request:9 - %s %s
+2025-10-18 10:33:04.588 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 10:33:04.589 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 10:33:04.590 | INFO     | api.github_api:_request:9 - %s %s
+2025-10-18 10:56:40.956 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 10:56:40.957 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 10:56:40.958 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 10:56:42.921 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 10:56:42.921 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 10:56:44.034 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 10:56:45.320 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:08:06.033 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:08:06.034 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:08:06.034 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:08:08.340 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:08:08.341 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:08:09.433 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:08:10.686 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:08:10.700 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:08:10.700 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:08:11.761 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:08:12.619 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:08:13.665 | INFO     | pages.login_page:navigate:9 - Navigate to login page
+2025-10-18 11:08:17.235 | INFO     | pages.login_page:login:14 - Filling login form for %s
+2025-10-18 11:08:19.333 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:10:41.203 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:10:41.204 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:10:41.204 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:10:43.295 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:10:43.295 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:10:44.551 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:10:45.933 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:10:45.953 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:10:45.953 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:10:47.783 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:10:49.908 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:10:51.616 | INFO     | pages.login_page:navigate:9 - Navigate to login page
+2025-10-18 11:10:56.065 | INFO     | pages.login_page:login:14 - Filling login form for %s
+2025-10-18 11:10:57.993 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:20:23.736 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:20:23.736 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:20:23.737 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:20:27.621 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:20:27.622 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:20:28.708 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:20:30.081 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:20:30.096 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:20:30.096 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:20:31.242 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:20:32.097 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:20:33.126 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:20:34.058 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:20:37.753 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:20:39.288 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:20:40.679 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:20:44.945 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:20:45.469 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:20:46.533 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:20:50.557 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:20:59.313 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:20:59.313 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:20:59.313 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:21:01.222 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:21:01.222 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:21:02.922 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:21:06.493 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:21:06.507 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:21:06.507 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:21:07.847 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:21:08.709 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:21:09.715 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:21:10.517 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:21:14.218 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:21:15.288 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:21:16.887 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:21:21.214 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:21:21.674 | INFO     | pages.login_page:navigate:12 - Navigate to login page
+2025-10-18 11:21:22.870 | INFO     | pages.login_page:login:16 - Filling login form for %s
+2025-10-18 11:21:26.918 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:26:06.393 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:26:06.393 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:26:06.394 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:26:08.578 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:26:08.579 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:26:09.724 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:26:11.006 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:26:11.021 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:26:11.022 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:26:13.859 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:26:14.721 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:26:15.736 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:26:17.777 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:26:30.670 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:26:30.712 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:26:31.801 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:26:33.491 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:26:44.344 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:26:44.666 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:26:44.988 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:26:47.080 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:26:58.451 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:26:59.055 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:50:56.178 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:50:56.179 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:50:56.179 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:50:58.520 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:50:58.520 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:51:02.076 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:51:05.479 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:51:05.490 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:51:05.490 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:51:07.066 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:51:07.916 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:51:08.727 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:51:12.688 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:51:23.798 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:51:23.815 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:51:24.999 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:51:26.416 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:51:37.067 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:51:37.390 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:51:37.730 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:51:38.881 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:51:49.609 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:51:49.781 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:51:58.511 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:51:58.512 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:51:58.512 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:52:08.812 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:52:08.813 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:52:11.353 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:52:20.062 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:52:20.076 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:52:20.076 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:52:21.280 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:52:22.144 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:52:23.134 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:52:24.187 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:52:34.870 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:52:34.889 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 11:52:35.912 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:52:37.366 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:52:48.061 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:52:48.383 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:52:48.764 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 11:52:50.008 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 11:53:00.667 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 11:53:00.888 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 11:59:13.082 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 11:59:13.083 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 11:59:13.083 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:59:17.092 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 11:59:17.092 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:59:18.193 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:59:19.485 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 11:59:19.500 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 11:59:19.501 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 11:59:20.563 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 11:59:21.429 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 11:59:22.441 | INFO     | pages.login_page:navigate:50 - Navigate to login page
+2025-10-18 11:59:24.020 | INFO     | pages.login_page:login:59 - Filling login form for %s
+2025-10-18 11:59:40.297 | ERROR    | pages.login_page:login:67 - Login failed or profile menu did not appear
+2025-10-18 11:59:41.394 | INFO     | pages.login_page:navigate:50 - Navigate to login page
+2025-10-18 11:59:44.286 | INFO     | pages.login_page:login:59 - Filling login form for %s
+2025-10-18 12:04:00.452 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:04:00.453 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:04:00.453 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:04:02.759 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 12:04:02.760 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:04:03.863 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:04:09.176 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 12:04:09.190 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:04:09.190 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:04:10.250 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 12:04:11.150 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:04:12.149 | INFO     | pages.login_page:navigate:50 - Navigate to login page
+2025-10-18 12:04:13.077 | INFO     | pages.login_page:login:59 - Filling login form for %s
+2025-10-18 12:04:28.641 | ERROR    | pages.login_page:login:67 - Login failed or profile menu did not appear
+2025-10-18 12:04:29.775 | INFO     | pages.login_page:navigate:50 - Navigate to login page
+2025-10-18 12:04:31.336 | INFO     | pages.login_page:login:59 - Filling login form for %s
+2025-10-18 12:04:47.018 | ERROR    | pages.login_page:login:67 - Login failed or profile menu did not appear
+2025-10-18 12:04:47.293 | INFO     | pages.login_page:navigate:50 - Navigate to login page
+2025-10-18 12:04:48.245 | INFO     | pages.login_page:login:59 - Filling login form for %s
+2025-10-18 12:05:03.910 | ERROR    | pages.login_page:login:67 - Login failed or profile menu did not appear
+2025-10-18 12:15:41.674 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:15:41.675 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:15:41.675 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:15:42.993 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:15:42.993 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:15:44.873 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:15:45.742 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:15:49.374 | INFO     | pages.login_page:login:105 - Filling login form for %s
+2025-10-18 12:16:05.611 | ERROR    | pages.login_page:login:114 - Login failed or profile menu did not appear
+2025-10-18 12:16:06.878 | INFO     | conftest:browser_context:76 - Loaded saved session from state.json
+2025-10-18 12:16:07.281 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:16:08.748 | INFO     | pages.login_page:login:105 - Filling login form for %s
+2025-10-18 12:16:25.288 | ERROR    | pages.login_page:login:114 - Login failed or profile menu did not appear
+2025-10-18 12:16:25.615 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:18:15.195 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:18:15.196 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:18:15.197 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:18:16.566 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:18:16.567 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:18:18.783 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:18:19.667 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:18:21.416 | INFO     | pages.login_page:login:105 - Filling login form for %s
+2025-10-18 12:18:37.645 | ERROR    | pages.login_page:login:114 - Login failed or profile menu did not appear
+2025-10-18 12:18:38.905 | INFO     | conftest:browser_context:76 - Loaded saved session from state.json
+2025-10-18 12:18:39.294 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:18:53.333 | INFO     | pages.login_page:navigate:93 - Navigate to login page
+2025-10-18 12:21:41.984 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:21:41.985 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:21:41.986 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:21:43.374 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:21:43.375 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:21:45.652 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:21:46.582 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:21:48.621 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:22:00.243 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:22:00.277 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 12:22:01.341 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:22:02.783 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:22:11.111 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:24:40.627 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:24:40.628 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:24:40.628 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:24:41.960 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:24:41.960 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:24:43.895 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:24:44.746 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:24:45.656 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:27:27.826 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:27:27.827 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:27:27.827 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:27:30.188 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 12:27:30.188 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:27:34.930 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:27:36.242 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 12:27:36.266 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:27:36.266 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:27:37.352 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 12:27:38.213 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:27:39.258 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:27:40.160 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:27:50.740 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:27:50.758 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 12:27:51.784 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:27:53.357 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:28:04.039 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:28:04.376 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 12:28:04.724 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:28:05.932 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:28:16.618 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:28:16.807 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 12:29:57.388 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:29:57.389 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:29:57.389 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:29:58.586 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:29:58.587 | INFO     | api.github_api:_request:10 - %s %s
+2025-10-18 12:30:00.560 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:30:01.474 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:30:02.467 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:47:39.014 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:47:39.015 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:47:39.015 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:47:43.384 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 12:47:43.385 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:47:44.483 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:47:45.704 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 12:47:45.728 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:47:45.729 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:47:56.103 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 12:47:56.962 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 12:47:57.958 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:48:01.654 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:48:12.288 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:48:12.317 | INFO     | conftest:browser_context:14 - Starting browser context: %s headless=%s
+2025-10-18 12:48:13.370 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:48:14.888 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:48:25.558 | ERROR    | pages.login_page:login:28 - Profile menu did not appear after login
+2025-10-18 12:48:25.923 | ERROR    | conftest:page:31 - Saved failure screenshot: %s
+2025-10-18 12:48:26.270 | INFO     | pages.login_page:navigate:13 - Navigate to login page
+2025-10-18 12:48:27.377 | INFO     | pages.login_page:login:19 - Filling login form for %s
+2025-10-18 12:59:52.802 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 12:59:52.803 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 12:59:52.803 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:59:55.715 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 12:59:55.716 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:59:56.837 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:59:58.064 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 12:59:58.079 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 12:59:58.079 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 12:59:59.119 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 12:59:59.965 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 13:00:01.020 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:00:04.766 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:00:20.559 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:00:21.135 | WARNING  | conftest:browser_context:64 - No saved session found. Tests will attempt login manually.
+2025-10-18 13:00:21.663 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:00:23.170 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:00:39.282 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:00:39.577 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:00:40.832 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:00:56.679 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:01:39.755 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 13:01:39.756 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 13:01:39.756 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:01:42.398 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 13:01:42.398 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:01:44.632 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:01:45.805 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 13:01:45.823 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 13:01:45.824 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:01:56.532 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 13:01:57.386 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 13:01:58.371 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:02:00.750 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:02:16.466 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:02:17.742 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 13:02:18.205 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:02:20.650 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:02:25.017 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:02:26.129 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:20:07.647 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 13:20:07.648 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 13:20:07.648 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:20:09.831 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 13:20:09.831 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:20:14.950 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:20:16.280 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 13:20:16.318 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 13:20:16.318 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:20:17.612 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 13:20:18.598 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 13:20:19.683 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:20:23.824 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:20:39.483 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:20:40.822 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 13:20:41.212 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:20:46.928 | INFO     | pages.login_page:login:66 - Filling login form for %s
+2025-10-18 13:21:02.912 | ERROR    | pages.login_page:login:75 - Login failed or profile menu did not appear
+2025-10-18 13:21:03.335 | INFO     | pages.login_page:navigate:51 - Navigate to login page
+2025-10-18 13:46:07.670 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 13:46:07.671 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 13:46:07.671 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:46:09.885 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 13:46:09.886 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:46:11.114 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:46:12.600 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 13:46:12.653 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 13:46:12.654 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:46:15.108 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 13:46:16.020 | INFO     | tests.test_cross_platform:test_cross_browser_login:7 - Cross-browser test on %s
+2025-10-18 13:46:17.174 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:46:20.942 | INFO     | pages.login_page:login:131 - Filling login form for %s
+2025-10-18 13:46:26.868 | ERROR    | pages.login_page:login:147 - Login failed: GitHub returned error message: %s
+2025-10-18 13:46:28.154 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 13:46:28.585 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:46:42.193 | WARNING  | pages.login_page:navigate:116 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 13:46:42.211 | INFO     | pages.login_page:login:131 - Filling login form for %s
+2025-10-18 13:50:09.369 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 13:50:09.370 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 13:50:09.370 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:50:11.435 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 13:50:11.436 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:50:14.615 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:50:16.258 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 13:50:16.293 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 13:50:16.293 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:50:17.419 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 13:50:18.353 | INFO     | tests.test_cross_platform:test_cross_browser_login:31 - Cross-browser test on %s
+2025-10-18 13:50:19.384 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:50:20.300 | INFO     | pages.login_page:login:131 - Filling login form for %s
+2025-10-18 13:50:27.567 | ERROR    | pages.login_page:login:149 - Login failed: Profile menu did not appear or unexpected page loaded
+2025-10-18 13:50:28.801 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 13:50:29.185 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:50:44.759 | WARNING  | pages.login_page:navigate:116 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 13:50:44.777 | INFO     | pages.login_page:login:131 - Filling login form for %s
+2025-10-18 13:56:01.426 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 13:56:01.427 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 13:56:01.427 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:56:12.271 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 13:56:12.273 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:56:13.732 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:56:15.088 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 13:56:15.137 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 13:56:15.138 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 13:56:21.824 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 13:56:22.762 | INFO     | tests.test_cross_platform:test_cross_browser_login:31 - Cross-browser test on %s
+2025-10-18 13:56:23.887 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:56:25.212 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 13:56:36.715 | ERROR    | pages.login_page:login:152 - Login failed: Profile menu did not appear or unexpected page loaded
+2025-10-18 13:56:37.315 | WARNING  | conftest:browser_context:64 - No saved session found. Tests will attempt login manually.
+2025-10-18 13:56:37.870 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 13:56:39.335 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 13:56:50.757 | ERROR    | pages.login_page:login:152 - Login failed: Profile menu did not appear or unexpected page loaded
+2025-10-18 14:04:30.726 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 14:04:30.727 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 14:04:30.727 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:04:38.941 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 14:04:38.942 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:04:40.203 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:04:42.125 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 14:04:42.173 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 14:04:42.174 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:04:44.709 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 14:04:45.603 | INFO     | tests.test_cross_platform:test_cross_browser_login:31 - Cross-browser test on %s
+2025-10-18 14:04:46.614 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:04:52.762 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 14:05:04.160 | ERROR    | pages.login_page:login:152 - Login failed: Profile menu did not appear or unexpected page loaded
+2025-10-18 14:05:25.790 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 14:05:26.150 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:05:38.068 | WARNING  | pages.login_page:navigate:116 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 14:05:38.085 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 14:09:28.005 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 14:09:28.006 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 14:09:28.006 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:09:30.097 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 14:09:30.098 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:09:32.860 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:09:34.248 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 14:09:34.274 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 14:09:34.275 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:09:35.421 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 14:09:36.330 | INFO     | tests.test_cross_platform:test_cross_browser_login:34 - Cross-browser test on %s
+2025-10-18 14:09:38.608 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 14:09:38.942 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:09:53.905 | WARNING  | pages.login_page:navigate:116 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 14:09:53.925 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 14:36:35.225 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 14:36:35.226 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 14:36:35.227 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:36:39.323 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 14:36:39.324 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:36:44.322 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:36:45.624 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 14:36:45.674 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 14:36:45.675 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:36:46.902 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 14:36:47.835 | INFO     | tests.test_cross_platform:test_cross_browser_login:34 - Cross-browser test on %s
+2025-10-18 14:36:50.171 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 14:36:50.571 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:37:03.489 | WARNING  | pages.login_page:navigate:116 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 14:37:03.503 | INFO     | pages.login_page:login:128 - Filling login form for %s
+2025-10-18 14:39:20.575 | INFO     | utils.helpers:unique_name:6 - Generated unique name: %s
+2025-10-18 14:39:20.576 | INFO     | tests.test_api_operations:test_repository_api_crud:13 - Creating repository via API: %s
+2025-10-18 14:39:20.576 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:39:25.285 | INFO     | tests.test_api_operations:test_repository_api_crud:16 - Repository created: %s
+2025-10-18 14:39:25.286 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:39:26.543 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:39:27.905 | INFO     | tests.test_api_operations:test_repository_api_crud:25 - Repository deleted: %s
+2025-10-18 14:39:27.957 | INFO     | tests.test_authentication:test_api_authentication:7 - Testing API token authentication
+2025-10-18 14:39:27.958 | INFO     | api.github_api:_request:40 - %s %s
+2025-10-18 14:39:29.120 | INFO     | tests.test_authentication:test_api_authentication:12 - API authentication successful for %s
+2025-10-18 14:39:30.029 | INFO     | tests.test_cross_platform:test_cross_browser_login:33 - Cross-browser test on %s
+2025-10-18 14:39:31.055 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:39:36.302 | INFO     | pages.login_page:login:127 - Filling login form for %s
+2025-10-18 14:39:50.163 | ERROR    | pages.login_page:login:150 - Login failed: Profile menu did not appear or unexpected page loaded
+2025-10-18 14:39:51.427 | INFO     | conftest:browser_context:61 - Loaded saved session from state.json
+2025-10-18 14:39:51.767 | INFO     | pages.login_page:navigate:107 - Navigate to login page
+2025-10-18 14:40:03.971 | WARNING  | pages.login_page:navigate:114 - Did not find login input. May be already logged in or on an error page.
+2025-10-18 14:40:03.990 | INFO     | pages.login_page:login:127 - Filling login form for %s

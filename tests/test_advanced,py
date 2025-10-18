@@ -1,0 +1,5 @@
+from config import logger
+
+def test_accessibility_placeholder():
+    logger.info("Accessibility placeholder - extend using axe-core or similar tools")
+    assert True
